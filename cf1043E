@@ -32,6 +32,7 @@ signed main(){
 			cin>>x>>y>>z;
 			int l=max(0ll,z-y);
 			int r=min(x,z);
+//r-l>2!!!
 			while(r-l>2){
 				int c=l+(r-l)/3;
 				int v=r-(r-l)/3;
